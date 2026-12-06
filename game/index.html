@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RINGHEART — Mine the Rings of AURELIA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0e1e; overflow: hidden; }
+  #game { display: block; width: 1280px; height: 720px; }
+  #state { display: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<pre id="state">{}</pre>
+<script type="module">
+  import { boot } from './src/main.js';
+  boot('game');
+</script>
+</body>
+</html>
